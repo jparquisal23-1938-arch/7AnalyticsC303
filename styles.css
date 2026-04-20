@@ -1,0 +1,156 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#020617);
+color:#e2e8f0;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+position:fixed;
+width:100%;
+z-index:1000;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:#e2e8f0;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+color:#38bdf8;
+}
+
+/* GLASS EFFECT */
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-content{
+display:flex;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.hero img{
+width:220px;
+height:220px;
+border-radius:50%;
+border:4px solid #38bdf8;
+box-shadow:0 0 30px #38bdf8;
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+}
+
+.hero-text h1{
+font-size:40px;
+}
+
+.hero-text span{
+color:#38bdf8;
+}
+
+.hero-text p{
+margin:10px 0;
+color:#94a3b8;
+}
+
+/* BUTTON */
+.btn{
+padding:10px 20px;
+border:none;
+background:#38bdf8;
+color:#020617;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* SECTION */
+.section{
+padding:120px 10%;
+display:none;
+}
+
+.section.active{
+display:block;
+}
+
+/* CARD */
+.card{
+padding:30px;
+border-radius:15px;
+margin-top:20px;
+}
+
+/* PROJECTS */
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.project{
+padding:25px;
+border-radius:15px;
+background:rgba(255,255,255,0.05);
+transition:0.3s;
+text-decoration:none;
+color:white;
+}
+
+.project:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 0 25px #38bdf8;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+margin-top:50px;
+color:#94a3b8;
+}
